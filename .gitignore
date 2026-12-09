@@ -1,11 +1,10 @@
-<<<<<<< HEAD
 build/
 kv
 *.db
 *.db.tmp
 *.o
 *.d
-=======
+
 # Prerequisites
 *.d
 
@@ -61,4 +60,3 @@ dkms.conf
 
 # debug information files
 *.dwo
->>>>>>> a99d11b2bfeefefb12b9061a418b9a11becbf1ae
